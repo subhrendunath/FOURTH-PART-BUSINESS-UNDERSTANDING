@@ -1,0 +1,46 @@
+
+CHURN PREDICTION MODEL - PERFORMANCE SUMMARY
+============================================================
+
+DATASET INFORMATION:
+  • Total Records: 20
+  • Training Set Size: 16 (80.0%)
+  • Test Set Size: 4 (20.0%)
+  • Churn Rate: 45.00%
+  • Class Balance (Training): 43.75% Churn
+
+FEATURES:
+  • Numeric Features: age, tenure, monthly_charges
+  • Categorical Features: contract_type, internet_service, payment_method, senior_citizen, partner, dependents
+  • Total Features: 18 (after encoding)
+
+MODEL PERFORMANCE (Test Set):
+  • Accuracy: 0.7500
+  • Precision (Churn): 1.0000
+  • Recall (Churn): 0.5000
+  • F1-Score (Churn): 0.6667
+  • ROC-AUC Score: 1.0000
+
+CONFUSION MATRIX:
+  • True Negatives: 2
+  • False Positives: 0
+  • False Negatives: 1
+  • True Positives: 1
+
+INTERPRETATION:
+  • The model correctly identifies 75.0% of customers
+  • When predicting churn, the model is 100.0% accurate
+  • The model catches 50.0% of actual churners
+  • ROC-AUC of 1.000 indicates excellent discrimination
+
+GENERATED VISUALIZATIONS:
+  1. 01_churn_distribution.png - Overall churn distribution
+  2. 02_numeric_features_distribution.png - Distribution of numeric features
+  3. 03_categorical_features_vs_churn.png - Categorical features analysis
+  4. 04_confusion_matrix.png - Model predictions confusion matrix
+  5. 05_roc_curve.png - ROC curve and AUC score
+  6. 06_feature_importance.png - Top features influencing predictions
+  7. 07_prediction_probability_distribution.png - Probability distributions
+  8. 08_performance_metrics.png - Performance by class metrics
+  9. 09_correlation_with_churn.png - Feature correlations with churn
+  10. 10_summary_report.txt - This summary report

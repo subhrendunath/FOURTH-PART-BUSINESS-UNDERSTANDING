@@ -1,0 +1,21 @@
+age,tenure,monthly_charges,contract_type,internet_service,payment_method,senior_citizen,partner,dependents,churn
+34,12,56.95,Month-to-month,Fiber optic,Electronic check,False,True,False,no
+52,34,42.30,One year,DSL,Bank transfer,True,False,False,no
+23,3,70.35,Month-to-month,Fiber optic,Electronic check,False,False,False,yes
+45,27,29.85,Two year,None,Mailed check,False,True,True,no
+37,8,89.10,Month-to-month,Fiber optic,Electronic check,False,False,False,yes
+58,46,35.45,One year,DSL,Credit card,True,True,True,no
+29,13,65.60,Month-to-month,DSL,Electronic check,False,False,False,yes
+61,59,49.95,Two year,Fiber optic,Bank transfer,True,True,False,no
+42,18,74.50,Month-to-month,Fiber optic,Electronic check,False,True,True,yes
+50,5,47.20,Month-to-month,DSL,Mailed check,True,False,False,yes
+31,22,30.80,One year,None,Bank transfer,False,True,True,no
+54,40,69.55,Two year,Fiber optic,Credit card,True,True,False,no
+28,2,88.15,Month-to-month,Fiber optic,Electronic check,False,False,False,yes
+49,36,33.00,One year,DSL,Mailed check,False,True,True,no
+39,20,45.85,Month-to-month,None,Bank transfer,False,True,False,no
+44,11,77.10,Month-to-month,Fiber optic,Electronic check,False,False,False,yes
+57,50,38.65,Two year,DSL,Credit card,True,True,True,no
+33,7,60.25,One year,Fiber optic,Bank transfer,False,True,False,yes
+48,15,55.95,Month-to-month,DSL,Electronic check,False,False,False,yes
+41,29,42.75,One year,None,Credit card,False,True,True,no
