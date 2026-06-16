@@ -60,3 +60,4 @@ Run:
 ```bash
 pytest test_api.py
 ```
+## to run API - put code in the browser : http://127.0.0.1:8000/docs
